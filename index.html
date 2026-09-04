@@ -1,0 +1,651 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cẩm nang sử dụng — Hệ thống Hội nghị truyền hình TP.HCM (Poly)</title>
+<meta name="description" content="Cẩm nang hướng dẫn sử dụng hệ thống Hội nghị truyền hình trực tuyến TP. Hồ Chí Minh — thiết bị Poly G62/E60/A2.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@500;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<div class="progress-rail"><div class="bar" id="progressBar"></div></div>
+
+<header class="topbar">
+  <div class="brand"><span class="dot"></span>HNTT · Poly Guide</div>
+  <button class="menu-btn" id="menuBtn" aria-label="Mở menu">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+  </button>
+</header>
+<div class="overlay" id="overlay"></div>
+
+<aside class="sidebar" id="sidebar">
+  <div class="sidebar-head">
+    <div class="brand"><span class="dot"></span>HNTT&nbsp;Poly&nbsp;Guide</div>
+    <div class="subtitle">Cẩm nang sử dụng hệ thống Hội nghị truyền hình trực tuyến — TP. Hồ Chí Minh</div>
+    <div class="badge">v1.0 · 07/2026</div>
+  </div>
+
+  <div class="sidebar-search">
+    <input type="text" id="navSearch" placeholder="Tìm nhanh mục hướng dẫn…">
+  </div>
+
+  <nav class="sidebar-nav">
+    <div class="nav-group">
+      <a class="nav-link" data-target="tong-quan" href="#tong-quan"><span class="n">00</span>Tổng quan hệ thống</a>
+    </div>
+
+    <div class="nav-group">
+      <div class="nav-group-title"><span class="num">I</span> Không gian phòng họp</div>
+      <a class="nav-link" data-target="khong-gian" href="#khong-gian"><span class="n">I</span>Thiết lập phòng họp</a>
+    </div>
+
+    <div class="nav-group">
+      <div class="nav-group-title"><span class="num">II</span> Kết nối thiết bị Poly</div>
+      <a class="nav-link" data-target="ket-noi-poly" href="#ket-noi-poly"><span class="n">II</span>Sơ đồ &amp; cổng kết nối</a>
+      <div class="nav-sub">
+        <a class="nav-link" data-target="bo-tri-camera" href="#bo-tri-camera">Bố trí camera</a>
+        <a class="nav-link" data-target="bo-tri-man-hinh" href="#bo-tri-man-hinh">Bố trí màn hình</a>
+        <a class="nav-link" data-target="bo-tri-mic-loa" href="#bo-tri-mic-loa">Bố trí micro &amp; loa</a>
+      </div>
+    </div>
+
+    <div class="nav-group">
+      <div class="nav-group-title"><span class="num">III</span> Hệ thống âm thanh</div>
+      <a class="nav-link" data-target="am-thanh" href="#am-thanh"><span class="n">III</span>Mixer &amp; Loa</a>
+      <div class="nav-sub">
+        <a class="nav-link" data-target="co-mixer" href="#co-mixer">Có Mixer</a>
+        <a class="nav-link" data-target="khong-mixer" href="#khong-mixer">Không có Mixer</a>
+      </div>
+    </div>
+
+    <div class="nav-group">
+      <div class="nav-group-title"><span class="num">IV</span> Hệ thống HNTT TP.HCM</div>
+      <a class="nav-link" data-target="he-thong-hcm" href="#he-thong-hcm"><span class="n">IV</span>Truy cập &amp; đăng nhập</a>
+      <div class="nav-sub">
+      
+        <a class="nav-link" data-target="vao-phong-hop" href="#vao-phong-hop">Kết nối vào phòng họp</a>
+      </div>
+    </div>
+
+    <div class="nav-group">
+      <div class="nav-group-title"><span class="num">V</span> Cấu hình thiết bị</div>
+      <a class="nav-link" data-target="cau-hinh" href="#cau-hinh"><span class="n">V</span>Tổng quan cấu hình</a>
+      <div class="nav-sub">
+        <a class="nav-link" data-target="cfg-1" href="#cfg-1">1. Truy cập bằng IP</a>
+        <a class="nav-link" data-target="cfg-2" href="#cfg-2">2. Đổi kênh âm thanh</a>
+        <a class="nav-link" data-target="cfg-3" href="#cfg-3">3. Pair remote Bluetooth</a>
+        <a class="nav-link" data-target="cfg-4" href="#cfg-4">4. Test loa</a>
+        <a class="nav-link" data-target="cfg-5" href="#cfg-5">5. Test mic</a>
+        <a class="nav-link" data-target="cfg-6" href="#cfg-6">6. Test đường truyền</a>
+        <a class="nav-link" data-target="cfg-7" href="#cfg-7">7. Remote điều khiển camera</a>
+        <a class="nav-link" data-target="cfg-8" href="#cfg-8">8. Kết nối laptop (Zoom)</a>
+      </div>
+    </div>
+
+    <div class="nav-group">
+      <div class="nav-group-title"><span class="num">VI</span> Xử lý sự cố</div>
+      <a class="nav-link" data-target="su-co" href="#su-co"><span class="n">VI</span>Lỗi thường gặp</a>
+    </div>
+  </nav>
+
+  <div class="sidebar-foot">
+  </div>
+</aside>
+
+<div class="layout">
+  <div class="content">
+
+    <!-- ============================= HERO / TỔNG QUAN ============================= -->
+    <section class="doc-section" id="tong-quan">
+      <div class="hero">
+        <span class="eyebrow">● Cẩm nang sử dụng · Hệ thống Hội nghị truyền hình</span>
+        <h1>Hệ thống Hội nghị truyền hình trực tuyến<br>Thành phố Hồ Chí Minh</h1>
+        <p>Hướng dẫn lắp đặt, đấu nối, cấu hình và xử lý sự cố cho bộ thiết bị Poly (G62 Codec · E60 Smart Camera · A2 Audio Bridge).</p>
+        <div class="hero-meta">
+          <span class="chip">Phiên bản <b>1.0</b></span>
+          <span class="chip">Cập nhật <b>07/2026</b></span>
+        </div>
+      </div>
+
+      <p class="lead">Giải pháp hội nghị truyền hình hiện đại, tối ưu cho phòng họp quy mô vừa và lớn, với hệ thống âm thanh tái tạo giọng nói rõ ràng, tích hợp khử ồn và triệt tiếng vọng; tương thích Microsoft Teams, Zoom và các nền tảng hội nghị tiêu chuẩn khác; cho phép mở rộng camera, micro, thiết bị âm thanh theo nhu cầu thực tế.</p>
+
+      <div class="device-grid">
+        <div class="device-card">
+          <span class="qty">SL: 1</span>
+          <h4>HP Poly G62 Codec</h4>
+          <p>Bộ xử lý trung tâm (Codec) — thu phát hình ảnh, âm thanh và thực hiện cuộc gọi hội nghị.</p>
+        </div>
+        <div class="device-card">
+          <span class="qty">SL: 1</span>
+          <h4>HP Poly E60 Smart Camera</h4>
+          <p>Camera thông minh, hỗ trợ tracking tự động theo người phát biểu.</p>
+        </div>
+        <div class="device-card">
+          <span class="qty">SL: 1</span>
+          <h4>HP Poly A2 Audio Bridge</h4>
+          <p>Bộ cầu nối âm thanh, tập trung tín hiệu từ các microphone hội nghị.</p>
+        </div>
+        <div class="device-card">
+          <span class="qty">SL: 3</span>
+          <h4>HP Poly A2 Microphone</h4>
+          <p>Micro hội nghị để bàn, thu giọng nói rõ ràng từ nhiều vị trí.</p>
+        </div>
+        <div class="device-card">
+          <span class="qty">SL: 1</span>
+          <h4>Remote điều khiển</h4>
+          <p>Điều khiển thiết bị, camera và cài đặt hệ thống qua Bluetooth.</p>
+        </div>
+        <div class="device-card" style="background:var(--navy-950); border-color:var(--navy-900);">
+          <span class="qty" style="background:rgba(23,184,184,.18); color:#8fe3e3;">Mục lục</span>
+          <h4 style="color:#fff;">6 phần hướng dẫn</h4>
+          <p style="color:#9fb3cc;">Từ thiết lập không gian đến xử lý 6 sự cố thường gặp nhất.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================= I. KHÔNG GIAN PHÒNG HỌP ============================= -->
+    <section class="doc-section" id="khong-gian">
+      <div class="section-kicker"><span class="roman">I</span></div>
+      <h2>Thiết lập không gian phòng họp</h2>
+      <p class="lead">Để đảm bảo chất lượng hình ảnh và âm thanh tốt nhất, việc bố trí phòng họp cần tuân thủ các nguyên tắc sau.</p>
+
+      <div class="prose">
+        <div class="port-map">
+          <div class="port-item">
+            <div class="pnum">◎</div>
+            <div><div class="pname">Vị trí phòng họp</div><div class="pdesc">Chọn nơi yên tĩnh, cách âm tốt, tránh tiếng ồn từ xe cộ hay thiết bị thông gió.</div></div>
+          </div>
+          <div class="port-item">
+            <div class="pnum">↕</div>
+            <div><div class="pname">Chiều cao trần</div><div class="pdesc">Ưu tiên phòng có chiều cao tối thiểu <strong>3,2m</strong> để tối ưu âm thanh, tránh dội ngược.</div></div>
+          </div>
+          <div class="port-item">
+            <div class="pnum">▦</div>
+            <div><div class="pname">Bố trí nội thất</div><div class="pdesc">Bàn ghế sắp xếp đối diện màn hình để camera thu hình đầy đủ mọi người, không ai bị quay lưng lại.</div></div>
+          </div>
+          <div class="port-item">
+            <div class="pnum">☀</div>
+            <div><div class="pname">Ánh sáng</div><div class="pdesc">Ánh sáng từ trên cao ở góc <strong>45°</strong> để làm rõ khuôn mặt; dùng rèm cửa để triệt ánh sáng tự nhiên gây ngược sáng camera.</div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================= II. KẾT NỐI THIẾT BỊ POLY ============================= -->
+    <section class="doc-section" id="ket-noi-poly">
+      <div class="section-kicker"><span class="roman">II</span></div>
+      <h2>Hướng dẫn kết nối thiết bị Poly</h2>
+      <p class="lead">Mô hình sử dụng thiết bị VCS chuyên dụng Poly — sử dụng thiết bị Codec để gọi vào phòng họp tùy theo yêu cầu phiên họp thành phố đã cấp cho đơn vị.</p>
+
+      <figure class="shot">
+        <img src="assets/img/so-do-poly.jpg" alt="Sơ đồ mô hình kết nối thiết bị Poly">
+        <figcaption><span class="tag">Sơ đồ</span> Mô hình sử dụng thiết bị VCS chuyên dụng Poly</figcaption>
+      </figure>
+
+      <div class="subsection">
+        <h3>Bảng cổng kết nối — Poly G62 Codec</h3>
+        <figure class="shot">
+          <img src="assets/img/bang-cong-g62.jpg" alt="Sơ đồ đánh số cổng kết nối Poly G62">
+          <figcaption><span class="tag">Thiết bị</span> Vị trí các cổng kết nối mặt sau Codec G62</figcaption>
+        </figure>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>STT</th><th>Cổng</th><th>Mô tả</th></tr></thead>
+            <tbody>
+              <tr><td>1</td><td>3.5 mm Output</td><td>Kết nối loa ngoài với hệ thống.</td></tr>
+              <tr><td>2</td><td>3.5 mm Input</td><td>Kết nối micro analog với hệ thống.</td></tr>
+              <tr><td>3</td><td>USB Type-A (3.0)</td><td>Kết nối camera USB hoặc thiết bị xử lý âm thanh USB (DSP).</td></tr>
+              <tr><td>4</td><td>HDMI Input</td><td>Kết nối nguồn nội dung HDMI hoặc camera HDMI; hỗ trợ chia sẻ nội dung và hiển thị từ máy tính.</td></tr>
+              <tr><td>5</td><td>USB Type-C</td><td>Kết nối laptop để dùng camera, loa, micro của hệ thống; hỗ trợ xuất hình ảnh (DP Alt Mode).</td></tr>
+              <tr><td>6</td><td>Pinhole Reset</td><td>Khôi phục cài đặt gốc (factory reset).</td></tr>
+              <tr><td>7</td><td>HDMI 2</td><td>Kết nối màn hình phụ (secondary monitor).</td></tr>
+              <tr><td>8</td><td>HDMI 1</td><td>Kết nối màn hình chính (primary monitor).</td></tr>
+              <tr><td>9</td><td>LLN Port</td><td>Kết nối thiết bị IP ngoại vi (micro IP, camera IP); không cấp nguồn, cần PoE switch hoặc injector.</td></tr>
+              <tr><td>10</td><td>PoE+ Power Input</td><td>Cấp nguồn cho thiết bị qua PoE+ và kết nối mạng doanh nghiệp.</td></tr>
+              <tr><td>11</td><td>Security Lock</td><td>Khe khóa vật lý để cố định thiết bị.</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="callout callout-note">
+          <div><b>Nguyên lý kết nối</b>
+            Codec kết nối và nhận tín hiệu camera qua cổng USB; xuất hình ảnh qua HDMI ra bộ chia HDMI hoặc thẳng ra TV. Cổng 3.5mm (line out) kết nối tới mixer để truyền tín hiệu âm thanh; cổng 3.5mm (line in) nhận tín hiệu từ mixer, hoặc nhận trực tiếp từ hệ thống 3 mic A2 tích hợp đối với phòng họp nhỏ.
+          </div>
+        </div>
+        <div class="callout callout-warn">
+          <div><b>Lưu ý trước khi họp</b>
+            Luôn kiểm tra đầu vào/đầu ra âm thanh, hình ảnh từ camera và âm thanh hội trường trước khi vào phòng họp để tránh sự cố không mong muốn.
+          </div>
+        </div>
+      </div>
+
+      <div class="subsection" id="bo-tri-camera">
+        <h3><span class="step-badge">◉</span>Bố trí Camera</h3>
+        <div class="prose">
+          <ul>
+            <li>Sử dụng camera đi kèm bộ thiết bị Codec. Kết nối trực tiếp bằng dây chuyên dụng, điều khiển qua remote hoặc tablet từ xa.</li>
+            <li><strong>Lưu ý:</strong> tất cả vị trí người tham gia phải nằm trong tầm kiểm soát (góc nhìn) của camera.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="subsection" id="bo-tri-man-hinh">
+        <h3><span class="step-badge">▤</span>Bố trí hệ thống màn hình hiển thị</h3>
+        <div class="prose">
+          <p><strong>Mô hình cơ bản (2 TV):</strong></p>
+          <ul>
+            <li><strong>TV 1 (Đầu xa):</strong> kết nối cổng HDMI 1 của Codec — hiển thị hình ảnh từ các điểm cầu khác và menu hệ thống.</li>
+            <li><strong>TV 2 (Đầu gần):</strong> kết nối cổng HDMI 2 của Codec — hiển thị hình ảnh camera tại chỗ thu lại (tự kiểm tra hình ảnh đơn vị mình).</li>
+          </ul>
+          <p><strong>Mô hình phòng lớn:</strong> dùng thêm bộ chia hình để cấp tín hiệu cho nhiều TV hơn, giúp đại biểu ngồi xa vẫn quan sát tốt.</p>
+        </div>
+      </div>
+
+      <div class="subsection" id="bo-tri-mic-loa">
+        <h3><span class="step-badge">◈</span>Bố trí micro và âm thanh</h3>
+        <div class="prose">
+          <ul>
+            <li><strong>Micro:</strong> đặt tại vị trí thuận tiện, đảm bảo mọi người phát biểu đều nằm trong tầm thu.</li>
+            <li><strong>Loa:</strong> đặt xa vị trí micro; hướng phát âm thanh của loa phải lệch trục với hướng bắt âm của micro để tránh hiện tượng hú/rít (feedback).</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================= III. ÂM THANH ============================= -->
+    <section class="doc-section" id="am-thanh">
+      <div class="section-kicker"><span class="roman">III</span></div>
+      <h2>Thiết lập hệ thống âm thanh (Mixer và Loa)</h2>
+      <p class="lead">Tùy vào việc phòng họp có bàn trộn âm thanh (Mixer) hay không, cách đấu nối tín hiệu âm thanh sẽ khác nhau.</p>
+
+      <div class="subsection" id="co-mixer">
+        <h3><span class="step-badge">A</span>Trường hợp có bàn trộn âm thanh (Mixer)</h3>
+        <figure class="shot">
+          <img src="assets/img/so-do-mixer.jpg" alt="Mô hình kết nối khi có Mixer">
+          <figcaption><span class="tag">Sơ đồ</span> Mô hình kết nối khi có Mixer</figcaption>
+        </figure>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Kết nối</th><th>Mô tả</th></tr></thead>
+            <tbody>
+              <tr><td>Codec (G62) → âm thanh đầu xa</td><td>Cổng <em>Line Out</em> của Codec kết nối vào cổng <em>Line In</em> trên Mixer để đưa âm thanh từ điểm cầu xa ra loa.</td></tr>
+              <tr><td>Gửi tiếng đi đầu xa</td><td>Cổng <em>Line In</em> của Codec kết nối vào cổng <em>Aux Sent</em> trên Mixer để gửi âm thanh tại hội trường đi.</td></tr>
+              <tr><td>Kết nối Micro</td><td>Hệ thống micro hội nghị kết nối vào cổng <em>Line In</em> trên Mixer, cấp tín hiệu ra đồng thời cả <em>Aux Sent</em> (đi đầu xa) và <em>Master Out</em> (ra loa tại chỗ).</td></tr>
+              <tr><td>Kết nối hệ thống Loa</td><td>Loa hội trường kết nối vào cổng <em>Master Out</em> (hoặc <em>Stereo Out</em>) của Mixer thông qua Amply.</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="callout callout-note"><div><b>Lưu ý kỹ thuật</b>Ưu tiên điều chỉnh âm thanh bằng cần gạt (fader), chỉ tăng Gain khi tiếng quá nhỏ để tránh méo tiếng.</div></div>
+      </div>
+
+      <div class="subsection" id="khong-mixer">
+        <h3><span class="step-badge">B</span>Trường hợp không có bàn trộn âm thanh (Mixer)</h3>
+        <figure class="shot">
+          <img src="assets/img/so-do-khong-mixer.jpg" alt="Mô hình kết nối khi không có Mixer">
+          <figcaption><span class="tag">Sơ đồ</span> Mô hình kết nối khi không có Mixer</figcaption>
+        </figure>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Kết nối</th><th>Mô tả</th></tr></thead>
+            <tbody>
+              <tr><td>Codec (G62) → âm thanh đầu xa</td><td>Cổng <em>Line Out</em> của Codec kết nối trực tiếp vào cổng <em>Line In</em> trên Amply để phát tiếng ra loa hội trường.</td></tr>
+              <tr><td>Kết nối mic</td><td>Cổng <em>Line In</em> của Codec kết nối thẳng vào cổng <em>Line Out</em> trên bộ tập trung mic hội thảo.</td></tr>
+              <tr><td>Điều chỉnh độ nhạy</td><td>Tín hiệu từ bộ tập trung mic thường nhỏ — cần tăng mức tín hiệu ra của bộ tập trung và độ nhạy cổng vào của Codec để đảm bảo chất lượng.</td></tr>
+              <tr><td>Kết nối loa tại chỗ</td><td>Một cổng <em>Line Out</em> khác của bộ tập trung mic kết nối với cổng vào Amply để đưa tiếng người phát biểu ra loa hội trường.</td></tr>
+              <tr><td>Ưu điểm</td><td>Tránh được hiện tượng loop âm thanh do tín hiệu từ Codec không bị quay ngược lại chính nó qua Amply.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      
+    </section>
+
+    <!-- ============================= IV. KẾT NỐI HỆ THỐNG HNTT TPHCM ============================= -->
+    <section class="doc-section" id="he-thong-hcm">
+      <div class="section-kicker"><span class="roman">IV</span></div>
+      <h2>Hướng dẫn kết nối hệ thống Hội nghị truyền hình TP. Hồ Chí Minh</h2>
+      <p class="lead">Sau khi hệ thống đã được đấu nối hoàn chỉnh, thực hiện truy cập và đăng nhập vào hệ thống hội nghị theo hai bước sau.</p>
+
+      <div class="shot-row two">
+        <figure class="shot">
+          <img src="assets/img/truy-cap-place-a-call.jpg" alt="Truy cập hệ thống - Place a Call">
+          <figcaption><span class="tag">Truy cập hệ thống</span> Chọn “Place a Call” để vào giao diện thực hiện cuộc gọi</figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="assets/img/dang-nhap-danh-ba.jpg" alt="Đăng nhập hệ thống - nhập phòng họp">
+          <figcaption><span class="tag">Đăng nhập hệ thống</span> Nhập thông tin phòng họp hoặc chọn từ danh bạ đã cài đặt sẵn</figcaption>
+        </figure>
+      </div>
+      <div class="subsection" id="vao-phong-hop">
+        <h3><span class="step-badge">→</span>Kết nối vào phòng họp</h3>
+        <div class="shot-row">
+          <figure class="shot">
+            <img src="assets/img/ket-noi-1-ten-phong.jpg" alt="Kiểm tra tên phòng họp">
+            <figcaption><span class="tag">Bước 1</span> Kiểm tra tên phòng cần họp</figcaption>
+          </figure>
+          <figure class="shot">
+            <img src="assets/img/ket-noi-2-call.jpg" alt="Bấm Call để tham gia phòng họp">
+            <figcaption><span class="tag">Bước 2</span> Bấm “Call” để tham gia</figcaption>
+          </figure>
+          <figure class="shot">
+            <img src="assets/img/ket-noi-3-cho-phep.jpg" alt="Cho phép sử dụng micro và camera">
+            <figcaption><span class="tag">Bước 3</span> Cho phép Micro / Camera</figcaption>
+          </figure>
+        </div>
+        <div class="prose">
+          <p>Kiểm tra tên phòng họp cần họp, ví dụ: <code>hnttpr.tphcm.gov.vn##8888</code>. Bấm <strong>Call</strong> để thực hiện tham gia phòng họp, sau đó chọn các icon Micro / Camera và chọn <strong>“Cho phép”</strong> để sử dụng microphone và camera.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================= V. CẤU HÌNH THIẾT BỊ ============================= -->
+    <section class="doc-section" id="cau-hinh">
+      <div class="section-kicker"><span class="roman">V</span></div>
+      <h2>Hướng dẫn cấu hình thiết bị</h2>
+      <p class="lead">8 tác vụ cấu hình phổ biến nhất khi vận hành hệ thống — từ truy cập quản trị đến điều khiển camera.</p>
+
+      <div class="subsection" id="cfg-1">
+        <h3><span class="step-badge">1</span>Truy cập vào thiết bị bằng IP thiết bị</h3>
+        <div class="prose">
+          <p>Xem thông tin thiết bị tại <strong>Setting → Information → System Detail</strong>. Xem IP của thiết bị tại mục <strong>IP Address</strong>.</p>
+        </div>
+        <figure class="shot">
+          <img src="assets/img/ip-thiet-bi.jpg" alt="Xem IP thiết bị trong System Detail">
+          <figcaption><span class="tag">Giao diện</span> Setting → Information → System Detail</figcaption>
+        </figure>
+        <div class="prose">
+          <p>Truy cập vào thiết bị bằng trình duyệt web: nhập IP của thiết bị lên thanh địa chỉ để vào trang quản trị.</p>
+        </div>
+        <figure class="shot">
+          <img src="assets/img/dang-nhap-web.jpg" alt="Đăng nhập trang quản trị web">
+          <figcaption><span class="tag">Trang quản trị</span> Đăng nhập bằng tài khoản quản trị</figcaption>
+        </figure>
+        <div class="prose">
+          <p>Đăng nhập với tài khoản mặc định (liên hệ kỹ thuật để lấy):</p>
+        </div>
+        <div>
+          <span class="cred"><span class="k">User:</span> ***** <button class="copy-btn" data-copy="không có đâu 😅">Chép</button></span>
+          <span class="cred"><span class="k">Password:</span> ************* <button class="copy-btn" data-copy="Chép làm gì nạ 😘">Chép</button></span>
+        </div>
+      </div>
+
+      <div class="subsection" id="cfg-2">
+        <h3><span class="step-badge">2</span>Đổi kênh xuất âm thanh: Jack 3.5mm (Loa ngoài) → HDMI (Loa TV)</h3>
+        <div class="prose">
+          <p>Trong giao diện thiết bị, vào <strong>Audio / Video → Audio → Output → Speaker Options</strong>. Tại đây chọn đầu ra âm thanh:</p>
+          <ul>
+            <li><strong>TV Speaker:</strong> sử dụng âm thanh tivi qua đường HDMI.</li>
+            <li><strong>Line Out:</strong> sử dụng loa ngoài theo đường 3.5mm, xuất ra Amply/Mixer của dàn âm thanh ngoài.</li>
+          </ul>
+          <p>Tại mục <strong>Line Out → Output Mode</strong>, chọn <strong>Fixed</strong> để cố định đường tiếng đã chọn ở bước trên.</p>
+        </div>
+        <figure class="shot">
+          <img src="assets/img/doi-kenh-am-thanh.jpg" alt="Đổi kênh xuất âm thanh Speaker Options">
+          <figcaption><span class="tag">Giao diện</span> Audio / Video → Audio → Output → Speaker Options</figcaption>
+        </figure>
+        <div class="callout callout-warn">
+          <div><b>Sử dụng Micro hội trường</b>Chỉnh option triệt Loop Âm (tránh loop từ mic hội trường): vào <strong>Audio / Video → Audio → Input → Playback Options</strong>, chọn <em>Playback to Far Sites</em>, <em>Mute Controlled</em>, <em>Echo Cancelled</em>.</div>
+        </div>
+        <figure class="shot">
+          <img src="assets/img/triet-loop-am.jpg" alt="Cấu hình triệt loop âm">
+          <figcaption><span class="tag">Giao diện</span> Audio Input → Playback Options</figcaption>
+        </figure>
+      </div>
+
+      <div class="subsection" id="cfg-3">
+        <h3><span class="step-badge">3</span>Hướng dẫn Pair remote Bluetooth</h3>
+        <div class="prose"><p>Vào <strong>General Settings → Remote Control → Start Discovery Mode</strong>.</p></div>
+        <figure class="shot">
+          <img src="assets/img/pair-remote-1.jpg" alt="Bắt đầu Discovery Mode cho remote">
+          <figcaption><span class="tag">Bước 1</span> General Settings → Remote Control → Start Discovery Mode</figcaption>
+        </figure>
+        <div class="prose"><p>Đảm bảo remote điều khiển ở gần thiết bị G62. Nhấn giữ nút đỏ trên remote cho đến khi hiện thông báo <strong>“Pairing was successful!”</strong></p></div>
+        <figure class="shot">
+          <img src="assets/img/pair-remote-2.jpg" alt="Pairing was successful">
+          <figcaption><span class="tag">Bước 2</span> Giữ nút đỏ đến khi ghép nối thành công</figcaption>
+        </figure>
+      </div>
+
+      <div class="subsection" id="cfg-4">
+        <h3><span class="step-badge">4</span>Hướng dẫn test âm thanh (Test loa)</h3>
+        <div class="prose">
+          <p>Vào <strong>Setting → Diagnostics → Speaker Test</strong>. Bấm <strong>Start</strong> để kiểm tra âm thanh xuất ra loa — loa hoạt động có tín hiệu sẽ nghe tiếng “bíp”. Bấm <strong>Stop</strong> để dừng.</p>
+        </div>
+        <figure class="shot">
+          <img src="assets/img/test-loa.jpg" alt="Speaker Test trong Diagnostics">
+          <figcaption><span class="tag">Giao diện</span> Setting → Diagnostics → Speaker Test</figcaption>
+        </figure>
+      </div>
+
+      <div class="subsection" id="cfg-5">
+        <h3><span class="step-badge">5</span>Hướng dẫn test âm thanh (Test Mic)</h3>
+        <div class="prose">
+          <p>Vào <strong>Setting → Diagnostics → Audio Meter</strong>. Khi thiết bị nhận mic, nói vào mic thì tín hiệu sẽ nhảy tại mục <strong>3.5 mm Line Input</strong>.</p>
+        </div>
+        <figure class="shot">
+          <img src="assets/img/test-mic.jpg" alt="Audio Meter trong Diagnostics">
+          <figcaption><span class="tag">Giao diện</span> Setting → Diagnostics → Audio Meter</figcaption>
+        </figure>
+      </div>
+
+      <div class="subsection" id="cfg-6">
+        <h3><span class="step-badge">6</span>Hướng dẫn test đường truyền</h3>
+        <div class="prose">
+          <p>Vào <strong>Setting → Diagnostics → Ping</strong>. Nhập IP của MCU cần kết nối, bấm <strong>Start</strong> để kiểm tra trạng thái đường truyền.</p>
+        </div>
+        <figure class="shot">
+          <img src="assets/img/test-ping.jpg" alt="Ping test trong Diagnostics">
+          <figcaption><span class="tag">Giao diện</span> Setting → Diagnostics → Ping</figcaption>
+        </figure>
+        <div class="port-map">
+          <div class="port-item">
+            <div class="pnum" style="background:#1a7a4c;">✓</div>
+            <div><div class="pname">H.323 is reachable</div><div class="pdesc">Đường truyền kết nối về MCU thành công.</div></div>
+          </div>
+          <div class="port-item">
+            <div class="pnum" style="background:var(--red-500);">✕</div>
+            <div><div class="pname">H.323 is not reachable</div><div class="pdesc">Kết nối về MCU không thành công — cần kiểm tra lại đường truyền.</div></div>
+          </div>
+        </div>
+        <figure class="shot">
+          <img src="assets/img/ping-ket-qua.jpg" alt="Kết quả ping đường truyền">
+          <figcaption><span class="tag">Kết quả</span> Trạng thái phản hồi Ping tới MCU</figcaption>
+        </figure>
+      </div>
+
+      <div class="subsection" id="cfg-7">
+        <h3><span class="step-badge">7</span>Mô tả sử dụng remote điều khiển Camera</h3>
+        <figure class="shot">
+          <img src="assets/img/remote-camera.jpg" alt="Remote điều khiển Poly">
+          <figcaption><span class="tag">Thiết bị</span> Remote điều khiển đi kèm hệ thống</figcaption>
+        </figure>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>STT</th><th>Tên nút bấm</th><th>Mô tả chức năng</th></tr></thead>
+            <tbody>
+              <tr><td>1</td><td>Standby</td><td>Bật/tắt thiết bị hoặc đánh thức thiết bị.</td></tr>
+              <tr><td>2</td><td>Direction</td><td>Điều chỉnh con trỏ menu và các tham số trong menu.</td></tr>
+              <tr><td>3</td><td>Return</td><td>Quay lại cấp menu phía trên.</td></tr>
+              <tr><td>4</td><td>Menu</td><td>Mở hoặc thoát menu.</td></tr>
+              <tr><td>5</td><td>No. 1 preset</td><td>Thiết lập vị trí camera preset: nhấn giữ 3 giây để lưu, nhấn nhanh để gọi vị trí preset.</td></tr>
+              <tr><td>6</td><td>No. 2 preset</td><td>Thiết lập vị trí camera preset: nhấn giữ 3 giây để lưu, nhấn nhanh để gọi vị trí preset.</td></tr>
+              <tr><td>7</td><td>Tracking on</td><td>Bật chế độ tracking (theo dõi). Lưu ý: nhấn nút Switch trước.</td></tr>
+              <tr><td>8</td><td>Tracking off</td><td>Tắt chế độ tracking.</td></tr>
+              <tr><td>9</td><td>Mute</td><td>Chức năng này bị vô hiệu hóa.</td></tr>
+              <tr><td>10</td><td>Home</td><td>Đưa camera về góc nhìn rộng nhất mà không cần dùng Zoom.</td></tr>
+              <tr><td>11</td><td>Zoom +</td><td>Phóng to kỹ thuật số. Không hỗ trợ khi bật tracking hoặc auto framing.</td></tr>
+              <tr><td>12</td><td>Zoom −</td><td>Thu nhỏ kỹ thuật số. Không hỗ trợ khi bật tracking hoặc auto framing.</td></tr>
+              <tr><td>13</td><td>Switch</td><td>Chuyển đổi các chế độ tracking.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="subsection" id="cfg-8">
+        <h3><span class="step-badge">8</span>Kết nối laptop để dùng camera/loa/micro hệ thống (DP Alt Mode) — họp Zoom</h3>
+        <div class="prose">
+          <ol>
+            <li>Dùng Remote chuyển G62 sang chế độ <strong>Device Mode</strong>.</li>
+            <li>Kết nối đồng thời cổng <strong>HDMI</strong> và <strong>Type-C</strong> trên thiết bị G62 vào laptop.</li>
+            <li>Sau khi kết nối thành công, màn hình TV/LED sẽ hiển thị màn hình máy tính.</li>
+            <li>Vào ứng dụng họp trực tuyến (Zoom / Meet / Teams…) và test loa, mic, camera trước khi họp.</li>
+          </ol>
+        </div>
+        <div class="shot-row">
+          <figure class="shot">
+            <img src="assets/img/device-mode.jpg" alt="Chuyển sang Device Mode">
+            <figcaption><span class="tag">Bước 1</span> Chuyển G62 sang Device Mode</figcaption>
+          </figure>
+          <figure class="shot">
+            <img src="assets/img/hdmi-typec.jpg" alt="Kết nối HDMI và Type-C">
+            <figcaption><span class="tag">Bước 2</span> Kết nối HDMI &amp; Type-C vào laptop</figcaption>
+          </figure>
+          <figure class="shot">
+            <img src="assets/img/hien-thi-may-tinh.jpg" alt="Màn hình TV hiển thị máy tính">
+            <figcaption><span class="tag">Bước 3</span> Màn hình TV/LED hiển thị máy tính</figcaption>
+          </figure>
+        </div>
+        <figure class="shot">
+          <img src="assets/img/app-hop-truc-tuyen.jpg" alt="Kiểm tra loa mic camera trên Zoom">
+          <figcaption><span class="tag">Bước 4</span> Kiểm tra loa, mic, camera trong ứng dụng họp trực tuyến</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ============================= VI. XỬ LÝ SỰ CỐ ============================= -->
+    <section class="doc-section" id="su-co">
+      <div class="section-kicker"><span class="roman">VI</span></div>
+      <h2>Các lỗi thường gặp và cách khắc phục</h2>
+      <p class="lead">Nhấp vào từng mục để xem chi tiết nguyên nhân và cách xử lý.</p>
+
+      <details class="issue" open>
+        <summary><span class="sev"></span>1. Gọi bị báo lỗi “Check &amp; correct the number”<span class="chev">›</span></summary>
+        <div class="issue-body">
+          <div class="grid2">
+            <div>
+              <h4>Lỗi &amp; nguyên nhân</h4>
+              <p>Khi bấm Call vào cuộc gọi, lỗi “check &amp; correct the number” xuất hiện, không thể kết nối vào cuộc gọi. Nguyên nhân: thiết bị Codec không nhận được IP nên không kết nối được vào phòng họp.</p>
+            </div>
+            <div>
+              <h4>Cách xử lý</h4>
+              <p>Đảm bảo thiết bị Codec đã nhận được IP: xem tại <strong>Setting → Information → System Detail → IP Address</strong>. Nếu IP thiết bị là <code>0.0.0.0</code>, kiểm tra lại dây LAN đã cắm vào cổng của adapter Codec chưa.</p>
+            </div>
+          </div>
+        </div>
+      </details>
+
+      <details class="issue">
+        <summary><span class="sev"></span>2. Gọi thành công nhưng bị văng sau 0.5–1 giây<span class="chev">›</span></summary>
+        <div class="issue-body">
+          <div class="grid2">
+            <div>
+              <h4>Lỗi &amp; nguyên nhân</h4>
+              <p>Thiết bị vẫn kết nối được vào cuộc gọi nhưng bị văng sau 0.5–1s, lặp lại liên tục. Nguyên nhân: option <strong>Gatekeeper</strong> trong cấu hình thiết bị đang bật.</p>
+            </div>
+            <div>
+              <h4>Cách xử lý</h4>
+              <p>Dùng một máy tính cùng mạng LAN với Codec, truy cập thiết bị qua <code>https://&lt;IP Codec&gt;</code>. Chỉnh option <strong>UseGatekeeper: Off</strong>, reboot lại thiết bị và thực hiện lại cuộc gọi — lúc này sẽ không còn bị văng nữa.</p>
+            </div>
+          </div>
+        </div>
+      </details>
+
+      <details class="issue">
+        <summary><span class="sev"></span>3. A2 Bridge nháy đỏ liên tục<span class="chev">›</span></summary>
+        <div class="issue-body">
+          <div class="grid2">
+            <div>
+              <h4>Lỗi &amp; nguyên nhân</h4>
+              <p>Khi khởi động bộ thiết bị, đèn A2 Bridge nháy đỏ liên tục, mic không thể kết nối được. Nguyên nhân: thiết bị A2 bị lỗi khi khởi động lên.</p>
+            </div>
+            <div>
+              <h4>Cách khắc phục — Factory reset A2</h4>
+              <ol>
+                <li>Ngắt nguồn POE của thiết bị A2.</li>
+                <li>Nhấn giữ nút Reset ở mặt trước thiết bị.</li>
+                <li>Trong lúc giữ nút Reset, cắm nguồn POE thiết bị A2.</li>
+                <li>Giữ thêm 10s, đến khi đèn nhấp nháy hồng thì thả nút Reset.</li>
+                <li>Sau 3 phút thiết bị chuyển hoàn toàn sang đèn trắng, mic sẽ kết nối được.</li>
+              </ol>
+            </div>
+          </div>
+          <figure class="shot" style="margin-top:14px; max-width:360px;">
+            <img src="assets/img/a2-factory-reset.jpg" alt="Nút Reset trên thiết bị A2 Bridge">
+            <figcaption><span class="tag">Thiết bị</span> Vị trí nút Reset trên A2 Bridge</figcaption>
+          </figure>
+        </div>
+      </details>
+
+      <details class="issue">
+        <summary><span class="sev"></span>4. Mở thiết bị A2 lên nhưng mic không kết nối được<span class="chev">›</span></summary>
+        <div class="issue-body">
+          <div class="grid2">
+            <div>
+              <h4>Lỗi &amp; nguyên nhân</h4>
+              <p>Thỉnh thoảng khi mở bộ thiết bị lên, A2 vẫn bình thường nhưng 3 microphone không sử dụng được. Nguyên nhân: một số đơn vị cắm microphone <em>sau</em> khi mở A2, khiến mic không được cấp nguồn đầy đủ.</p>
+            </div>
+            <div>
+              <h4>Cách khắc phục</h4>
+              <p>Ngắt nguồn thiết bị A2 và khởi động lại. <strong>Lưu ý:</strong> đấu nối microphone vào A2 <em>trước khi</em> bật nguồn thiết bị để tránh lỗi này.</p>
+            </div>
+          </div>
+        </div>
+      </details>
+
+      <details class="issue">
+        <summary><span class="sev"></span>5. Chuyển sang Device Mode nhưng không nhận được Cam, Mic<span class="chev">›</span></summary>
+        <div class="issue-body">
+          <div class="grid2">
+            <div>
+              <h4>Lỗi &amp; nguyên nhân</h4>
+              <p>Khi cắm dây HDMI &amp; Type-C để dùng chế độ Device Mode, máy tính không nhận được Cam, Mic, Loa của bộ Poly. Nguyên nhân: chưa chuyển sang chế độ Device Mode trên Poly trước khi cắm dây.</p>
+            </div>
+            <div>
+              <h4>Cách khắc phục</h4>
+              <p>Làm theo hướng dẫn tại <a href="#cfg-8">mục 8, phần V</a>: bật chế độ Device Mode trên Poly → cắm dây HDMI &amp; Type-C → vào cuộc họp để test loa, mic, cam trước khi họp.</p>
+            </div>
+          </div>
+        </div>
+      </details>
+
+      <details class="issue">
+        <summary><span class="sev"></span>6. Thiết bị bị mất kết nối Remote<span class="chev">›</span></summary>
+        <div class="issue-body">
+          <div class="grid2">
+            <div>
+              <h4>Lỗi &amp; nguyên nhân</h4>
+              <p>Khi bật thiết bị G62, không thể dùng remote để điều khiển. Nguyên nhân: remote có thể hết pin, hoặc mất kết nối Bluetooth với G62.</p>
+            </div>
+            <div>
+              <h4>Cách khắc phục</h4>
+              <ol>
+                <li>Kiểm tra pin của remote, đảm bảo còn sử dụng được.</li>
+                <li>Nếu pin còn tốt, pair lại remote với G62 theo <a href="#cfg-3">mục 3, phần V</a>.</li>
+                <li>Nếu quên IP của Codec, có thể cắm chuột vào Codec và điều khiển tạm thời để xem IP.</li>
+              </ol>
+            </div>
+          </div>
+        </div>
+      </details>
+
+      <div class="page-nav">
+        <a href="#tong-quan"><div class="dir">Về đầu trang</div><div class="lbl">Tổng quan hệ thống</div></a>
+        <a href="#khong-gian" class="next"><div class="dir">Bắt đầu lại</div><div class="lbl">I. Thiết lập không gian phòng họp</div></a>
+      </div>
+    </section>
+
+  </div>
+</div>
+
+<button class="top-btn" id="topBtn" aria-label="Về đầu trang">
+  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="19" x2="12" y2="5"/><polyline points="5 12 12 5 19 12"/></svg>
+</button>
+
+<script src="assets/js/app.js"></script>
+</body>
+</html>
